@@ -1,62 +1,56 @@
 # Mehreen Munir
 
-### AI Engineer | AI Agents, Automation & System Architecture
+**Python Developer | Geometry & Engineering Software**
 
-I build practical AI and data products for teams that need dependable research,
-automation, and decision support. My focus is evidence-aware workflows, clear
-human review points, and systems that are useful in day-to-day operations.
+I develop computational tools for modelling, analysing
+and optimizing physical, spatial and operational systems.
 
-## What I build
+My approach emphasizes understanding the underlying
+problem, adapting appropriate algorithms and independently
+validating computational results.
 
-- **Research and RAG workflows** — document ingestion, retrieval, grounded
-  answers, source traceability, and explicit insufficient-evidence handling.
-- **Automation and orchestration** — review-first process automation with clear
-  hand-offs, audit trails, and safe boundaries around external actions.
-- **Machine learning and forecasting prototypes** — feature engineering,
-  model evaluation, dashboards, and backtests using reproducible data.
+## Featured engineering work
 
-## Featured work
+### Adaptive Geometric Composition
 
-### [Evidence-Grounded Research Engine](https://github.com/clossal/evidence-grounded-research-engine)
+Computational geometry and optimization for irregular
+product arrangements within constrained physical spaces.
 
-A local research workspace for permitted PDFs: page-level evidence, cross-source
-analysis, citation validation, insufficient-evidence handling, and reviewable
-research memory. The public repository is source-only and does not redistribute
-publisher documents, model weights, indexes, or private research records.
+The project explores existing nesting algorithms, adaptive
+shape selection, variable sizing, spatial distribution
+and joint geometric refinement.
 
-### [Customer Support Automation & Human Review](https://github.com/clossal/customer-support-automation-human-review)
+- 25 products across eight shape families
+- 63.25% contour utilization
+- 3 mm minimum clearance
+- Independently validated geometry
+- SVG/DXF exports and interactive 3D visualization
 
-A runnable local workflow that classifies sample support records, retrieves FAQ
-sources, prepares grounded drafts, requires human review, and records decisions
-in SQLite. It intentionally does not send email or touch customer data.
+Repository and interactive demonstration coming soon.
 
-### [Solana ML Dashboard](https://github.com/clossal/solana-ml-dashboard)
+## Areas of focus
 
-A Streamlit demonstration using synthetic Solana-style data for feature
-engineering, a lightweight classification model, trend clustering, and a simple
-backtest. It is a portfolio prototype—not financial advice or a live signal.
+- Computational geometry and geometric optimization
+- Spatial data processing and GIS
+- Mathematical optimization and operations research
+- Production scheduling and resource allocation
+- Statistical modelling and time-series forecasting
+- Numerical methods and engineering visualization
 
-### [Telegram Strategy Simulator](https://github.com/clossal/Telegram-Strategy-Simulator)
+## Selected repositories
 
-An interactive Streamlit simulator for exploring strategy thresholds, risk
-controls, model signals, and backtest results on synthetic market-style data.
+- [Time Series Projects](https://github.com/clossal/time-series-projects)
+- [Evidence-Grounded Research Engine](https://github.com/clossal/evidence-grounded-research-engine)
+- [Customer Support Automation & Human Review](https://github.com/clossal/customer-support-automation-human-review)
 
-## Demonstrated tools
+## Professional experience
 
-Python, SQLite, Streamlit, scikit-learn, feature engineering, retrieval design,
-workflow state, review queues, audit logging, and local-first prototypes.
+Previous client work includes production scheduling,
+healthcare workforce optimization, resource allocation,
+inventory reconciliation, time-series forecasting and
+predictive modelling.
 
-## Ongoing work
+## Links
 
-The public research engine is available above. Prototype work on
-[Reddit GTM research](https://github.com/clossal/reddit-gtm-research) remains
-clearly marked as in progress; it is not presented as a finished agent system.
-
-## Working together
-
-I am available for focused AI engineering work: internal document Q&A,
-research and analysis workflows, review-first automation, and data or
-forecasting prototypes.
-
-- [Email Mehreen](mailto:mehreen.munir@protonmail.com)
-- Review each project README before assuming any feature is production-ready.
+[Portfolio](https://clossal.dev) ·
+[Upwork](https://www.upwork.com/freelancers/clossal)
