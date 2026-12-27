@@ -30,8 +30,8 @@ I’m especially interested in software that works with physical measurements. A
 <a href="https://clossal.dev/case-study-cookie-nesting">Clossal case study</a>
 </td>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/clossal/miami-e000-lidar"><img src="https://raw.githubusercontent.com/clossal/miami-e000-lidar/main/00_thumbnail.png" width="300" alt="Airborne laser returns from the Miami-Dade survey subset"></a></p>
-<strong><a href="https://github.com/clossal/miami-e000-lidar">Miami LiDAR Point Cloud Processing</a></strong>
+<p align="center"><a href="https://github.com/clossal/miami-lidar-point-cloud-processing"><img src="https://raw.githubusercontent.com/clossal/miami-lidar-point-cloud-processing/main/00_thumbnail.png" width="300" alt="Airborne laser returns from the Miami-Dade survey subset"></a></p>
+<strong><a href="https://github.com/clossal/miami-lidar-point-cloud-processing">Miami LiDAR Point Cloud Processing</a></strong>
 <p>Find a rooftop in the elevation view, then see how the survey classified those same points.</p>
 <a href="https://clossal.dev/case-study-miami-e000">Clossal case study</a>
 <br><sub>Survey data: Miami-Dade ITD via NOAA.</sub>
