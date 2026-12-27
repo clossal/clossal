@@ -4,6 +4,8 @@ I’m an independent software developer. I’ve worked commercially since 2019, 
 
 I’m especially interested in software that works with physical measurements. A drawing can look right even when the opening between two rollers is too small. A laser return has a location and an elevation, but turning that into a building height takes a ground reference. I like building tools that let someone check those distinctions for themselves.
 
+[![Two settings of the roller guide, drawn at the same scale](https://raw.githubusercontent.com/clossal/parametric-cad-automation/main/portfolio/01-settings.png)](https://github.com/clossal/parametric-cad-automation)
+
 ## A few projects you can explore
 
 - [Adaptive Geometric Composition](https://github.com/clossal/adaptive-geometric-composition) — see how moving seven neighboring pieces changed what would fit in one box.
