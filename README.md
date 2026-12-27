@@ -1,56 +1,17 @@
-# Mehreen Munir
+# Hi, I’m Mehreen Munir
 
-**Python Developer | Geometry & Engineering Software**
+I’m an independent software developer. I’ve worked commercially since 2019, on problems ranging from production scheduling and workforce allocation to statistical modelling and time-series forecasting.
 
-I develop computational tools for modelling, analysing
-and optimizing physical, spatial and operational systems.
+I’m especially interested in software that works with physical measurements. A drawing can look right even when the opening between two rollers is too small. A laser return has a location and an elevation, but turning that into a building height takes a ground reference. I like building tools that let someone check those distinctions for themselves.
 
-My approach emphasizes understanding the underlying
-problem, adapting appropriate algorithms and independently
-validating computational results.
+## A few projects you can explore
 
-## Featured engineering work
+- [Adaptive Geometric Composition](https://github.com/clossal/adaptive-geometric-composition) — see how moving seven neighboring pieces changed what would fit in one box.
+- [Parametric CAD Automation](https://clossal.dev/case-study-parametric-cad) — download a roller drawing and measure the opening in the editable DXF.
+- [Marco Polo BIM](https://clossal.dev/case-study-marco-polo) — inspect the walls and openings in a reconstructed apartment.
+- [Miami E000 LiDAR](https://clossal.dev/case-study-miami-e000) — compare elevation and classification views of the same laser returns.
+- [Karachi Price Intelligence](https://clossal.dev/case-study-karachi-price-intelligence) — follow an extracted price back to its cell on the scanned sheet.
 
-### Adaptive Geometric Composition
+My broader work includes mathematical optimization, operations research and [time-series analysis](https://github.com/clossal/time-series-projects). Across these fields, the practical question is often the same: which assumptions would change the answer?
 
-Computational geometry and optimization for irregular
-product arrangements within constrained physical spaces.
-
-The project explores existing nesting algorithms, adaptive
-shape selection, variable sizing, spatial distribution
-and joint geometric refinement.
-
-- 25 products across eight shape families
-- 63.25% contour utilization
-- 3 mm minimum clearance
-- Independently validated geometry
-- SVG/DXF exports and interactive 3D visualization
-
-Repository and interactive demonstration coming soon.
-
-## Areas of focus
-
-- Computational geometry and geometric optimization
-- Spatial data processing and GIS
-- Mathematical optimization and operations research
-- Production scheduling and resource allocation
-- Statistical modelling and time-series forecasting
-- Numerical methods and engineering visualization
-
-## Selected repositories
-
-- [Time Series Projects](https://github.com/clossal/time-series-projects)
-- [Evidence-Grounded Research Engine](https://github.com/clossal/evidence-grounded-research-engine)
-- [Customer Support Automation & Human Review](https://github.com/clossal/customer-support-automation-human-review)
-
-## Professional experience
-
-Previous client work includes production scheduling,
-healthcare workforce optimization, resource allocation,
-inventory reconciliation, time-series forecasting and
-predictive modelling.
-
-## Links
-
-[Portfolio](https://clossal.dev) ·
-[Upwork](https://www.upwork.com/freelancers/clossal)
+[Portfolio](https://clossal.dev) · [Upwork](https://www.upwork.com/freelancers/clossal) · [LinkedIn](https://www.linkedin.com/in/clossal/)
